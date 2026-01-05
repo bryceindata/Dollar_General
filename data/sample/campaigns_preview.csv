@@ -1,0 +1,4 @@
+campaign_id,category,channel,discount_depth,media_spend
+1,Snacks & Candy,SMS,0.15,18000
+2,Beverages,Email,0.1,24000
+3,Household Essentials,App Push,0.2,21000

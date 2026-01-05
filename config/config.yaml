@@ -1,0 +1,15 @@
+project:
+  name: dg-marketing-decision-science
+paths:
+  raw: data/raw
+  processed: data/processed
+  features: data/features
+  models: data/models
+  outputs: data/outputs
+spark:
+  app_name: dg_marketing_etl
+  master: local[*]
+modeling:
+  target: responded_7d
+  test_size: 0.2
+  random_state: 42

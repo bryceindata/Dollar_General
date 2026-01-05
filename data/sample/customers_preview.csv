@@ -1,0 +1,6 @@
+customer_id,segment,tenure_months,loyalty_score
+1,Value Seekers,12,0.42
+2,Deal Hunters,33,0.77
+3,Convenience Loyalists,8,0.38
+4,Habitual Buyers,60,0.92
+5,Value Seekers,4,0.21
